@@ -1,0 +1,638 @@
+/* @author Kat Glass, Southern Illinois University Developed: 11-17-2026 Tested: 12-10-2026 */
+@import url('https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Boogaloo&family=Creepster&family=DM+Mono:wght@400;500&family=Nunito+Sans:wght@400;700;800&family=Playfair+Display:wght@600;700&display=swap');
+:root {
+    --ink: #17251f;
+    --paper: #fbf7ed;
+    --green: #174b35;
+    --red: #a92f35;
+    --gold: #d7b76a;
+    --line: #d8dfd5;
+    --muted: #66746c;
+    --shadow: 0 12px 30px #10251b18;
+}
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 16px/1.65 'Nunito Sans',sans-serif;
+}
+.boogie {
+    position: relative;
+    isolation: isolate;
+}
+.boogie::before {
+    position: fixed;
+    z-index: -1;
+    inset: 0;
+    background: url("../media/boogie-bash/2026/gooplingbackground.png") center / cover no-repeat;
+    content: "";
+    opacity: 0.18;
+    pointer-events: none;
+}
+a {
+    color: inherit;
+}
+header {
+    background: #102c22;
+    color: white;
+    padding: 1rem max(1.25rem,calc((100% - 1180px)/2));
+    border-bottom: 5px solid var(--gold);
+}
+.brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+.brand h1 {
+    font: clamp(1.75rem,3.5vw,2.5rem) 'Boogaloo',cursive;
+    margin: 0;
+}
+.brand a {
+    text-decoration: none;
+    text-align: center;
+}
+.nav {
+    margin-top: .8rem;
+}
+.nav .slicknav_menu {
+    display: none;
+}
+.nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: .4rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.nav a {
+    display: block;
+    padding: .55rem .85rem;
+    border-radius: 7px;
+    color: white;
+    text-decoration: none;
+    font-weight: 800;
+}
+.nav a:hover,.nav .current {
+    background: #ffffff25;
+}
+.nav-toggle {
+    display: none;
+}
+.nav-toggle[hidden] {
+    display: none;
+}
+.wrap {
+    width: min(1180px,92%);
+    margin: auto;
+}
+.hero {
+    padding: 3rem 0 2rem;
+}
+.boogie-page-title {
+    text-align: center;
+}
+.hero img {
+    width: 100%;
+    max-height: 430px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+}
+.hero .wiki-hero-art {
+    display: block;
+    width: min(100%,760px);
+    max-height: 360px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+h2,h3,h4 {
+    font-family: 'Boogaloo',cursive;
+    line-height: 1.2;
+}
+h2 {
+    font-size: clamp(1.8rem,3vw,2.7rem);
+}
+.craftmas h1,
+.craftmas h2,
+.craftmas h3,
+.craftmas h4 {
+    font-family: 'Berkshire Swash',cursive;
+}
+.boogie h1,
+.boogie h2,
+.boogie h3,
+.boogie h4 {
+    font-family: 'Creepster',cursive;
+}
+.intro {
+    font-size: 1.15rem;
+    max-width: 780px;
+}
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    margin: 2rem 0;
+}
+.home-event-cards .card-body {
+    text-align: center;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.home-event-cards .card {
+    display: flex;
+    flex-direction: column;
+}
+.home-event-cards .card-body .button {
+    margin-top: auto;
+}
+.featured-media-cards .card-body h3 {
+    margin: 0;
+    color: #102c22;
+    text-align: center;
+}
+.card {
+    flex: 1 1 280px;
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+.card img {
+    width: 100%;
+    height: 205px;
+    object-fit: cover;
+    transition: transform .35s;
+}
+img[src="media/boogie-bash/2026/BoogieBashTitle.png"] {
+    object-fit: contain;
+}
+.card img:hover {
+    transform: scale(1.04);
+}
+.card-body,.panel {
+    padding: 1.25rem;
+}
+.button {
+    display: inline-block;
+    background: var(--green);
+    color: white;
+    text-decoration: none;
+    padding: .7rem 1.05rem;
+    border-radius: 8px;
+    font-weight: 800;
+    border: 0;
+    cursor: pointer;
+}
+.button:hover {
+    filter: brightness(1.15);
+}
+.panel {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 15px;
+    margin: 1.2rem 0;
+    box-shadow: var(--shadow);
+}
+.columns {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+}
+.columns>* {
+    flex: 1;
+    min-width: 0;
+}
+.banner {
+    padding: 1.2rem 1.5rem;
+    border-radius: 12px;
+    background: #e8efdf;
+    border-left: 6px solid var(--green);
+    margin: 1.5rem 0;
+}
+.event-banner {
+    background: #173d30;
+    color: white;
+    border-color: var(--gold);
+}
+.event-banner a {
+    color: white;
+}
+.list-clean {
+    padding-left: 1.25rem;
+}
+.plugin-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1rem;
+}
+.plugin-list > li {
+    flex: 0 0 calc(50% - .5rem);
+}
+.server-address,
+.server-spec-label {
+    color: #174b35;
+    font-size: 1.1em;
+    font-weight: 800;
+}
+.server-spec-label {
+    background: #e8efdf;
+}
+.text-link {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--green);
+    font: inherit;
+    font-weight: 700;
+    text-align: left;
+    text-decoration: underline;
+    cursor: pointer;
+}
+.expandable-note {
+    margin-top: 1.25rem;
+    padding: 1rem;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--paper);
+}
+.expandable-note h4 {
+    margin-top: 0;
+}
+.expandable-note h5 {
+    margin-bottom: .25rem;
+}
+.expandable-note p {
+    margin-top: 0;
+}
+li {
+    margin: .35rem 0;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+th,td {
+    text-align: left;
+    padding: .75rem;
+    border: 1px solid var(--line);
+}
+th {
+    background: #e8efdf;
+}
+.form-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.field {
+    flex: 1 1 220px;
+    display: flex;
+    flex-direction: column;
+    gap: .35rem;
+}
+.field.full {
+    flex-basis: 100%;
+}
+input,textarea,select {
+    font: inherit;
+    padding: .7rem;
+    border: 1px solid #aebbb0;
+    border-radius: 7px;
+    background: white;
+}
+textarea {
+    min-height: 130px;
+}
+.form-actions {
+    display: flex;
+    gap: .7rem;
+    margin-top: 1rem;
+}
+button[type=reset] {
+    padding: .7rem 1rem;
+    border: 0;
+    border-radius: 8px;
+}
+.wiki-links {
+    display: flex;
+    gap: .6rem;
+    flex-wrap: wrap;
+}
+.featured-media-link {
+    display: block;
+}
+.wiki-links a {
+    padding: .5rem .8rem;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    text-decoration: none;
+}
+.wiki-links a {
+    background: #1d4732;
+    color: white;
+    border-radius: 7px;
+}
+.character-card-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+.character-card-grid img {
+    display: block;
+    flex: 1 1 180px;
+    min-width: 0;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+}
+.gallery-placeholder {
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: repeating-linear-gradient(135deg,#e9eee4,#e9eee4 12px,#f7f5ed 12px,#f7f5ed 24px);
+    border-radius: 10px;
+    padding: 1rem;
+}
+.quest-cover-placeholder {
+    min-height: 320px;
+}
+.poster-art {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.poster-art img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: opacity .4s ease;
+}
+.poster-art-alternate {
+    opacity: 0;
+}
+.poster-art:hover .poster-art-alternate {
+    opacity: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+    .poster-art img {
+        transition: none;
+    }
+}
+.year-gallery-display {
+    display: block;
+    min-height: 220px;
+}
+.year-gallery-display.is-empty {
+    display: flex;
+}
+.year-gallery-display:not(.is-empty) {
+    padding: 0;
+    background: transparent;
+}
+.year-media-grid {
+    columns: 180px;
+    column-gap: .75rem;
+}
+.year-media-grid img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 0 .75rem;
+    border-radius: 6px;
+    break-inside: avoid;
+    cursor: zoom-in;
+}
+.lightbox {
+    position: relative;
+    width: min(1100px,96vw);
+    max-width: none;
+    max-height: 96vh;
+    padding: 3.5rem 1rem 1rem;
+    border: 0;
+    border-radius: 12px;
+    background: #0b100e;
+    color: white;
+}
+.lightbox.boogie-lightbox {
+    background: transparent;
+}
+.lightbox.boogie-lightbox::before {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    border-radius: inherit;
+    background: url("../media/boogie-bash/2026/gooplingbackground.png") center / cover no-repeat;
+    content: "";
+    opacity: .24;
+    pointer-events: none;
+}
+.lightbox::backdrop {
+    background: rgb(0 0 0 / 80%);
+}
+.lightbox-close {
+    position: absolute;
+    top: .5rem;
+    right: .75rem;
+    border: 0;
+    background: transparent;
+    color: white;
+    font-size: 2rem;
+    line-height: 1;
+    cursor: pointer;
+    z-index: 1;
+}
+.lightbox-content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+}
+.lightbox-content img {
+    display: block;
+    flex: 1 1 auto;
+    min-width: 0;
+    max-width: 100%;
+    max-height: 80vh;
+    margin: auto;
+    object-fit: contain;
+}
+.lightbox-previous,
+.lightbox-next {
+    flex: 0 0 3rem;
+    width: 3rem;
+    height: 3rem;
+    border: 0;
+    border-radius: 50%;
+    background: #ffffff24;
+    color: white;
+    font-size: 1.75rem;
+    cursor: pointer;
+}
+.lightbox-position {
+    position: relative;
+    z-index: 1;
+    margin: .75rem 0 0;
+    text-align: center;
+}
+.year-gallery-links a[aria-current="true"] {
+    font-weight: 800;
+    text-decoration-thickness: 2px;
+}
+.comment-box {
+    border-top: 1px solid var(--line);
+    margin-top: 3rem;
+    padding: 1.2rem 0;
+    color: var(--muted);
+}
+.comment-box textarea {
+    width: 100%;
+    min-height: 75px;
+}
+.site-footer {
+    margin-top: 4rem;
+    background: #102c22;
+    color: #e8eee5;
+    padding: 2rem 0;
+}
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+.site-footer a {
+    color: white;
+}
+.boogie {
+    --paper: #081b15;
+    --ink: #e6f5df;
+    --line: #315344;
+    --muted: #a8c1ad;
+    --green: #3f9b48;
+    --gold: #c8ee63;
+}
+.boogie header,.boogie .site-footer {
+    background: #04110d;
+}
+.boogie .card,.boogie .panel,.boogie table {
+    background: #10291f;
+    color: #e6f5df;
+}
+.boogie th {
+    background: #234b32;
+}
+.boogie .banner {
+    background: #173b28;
+    color: #eaffce;
+}
+.boogie .gallery-placeholder {
+    background: repeating-linear-gradient(135deg,#173b28,#173b28 12px,#0e281d 12px,#0e281d 24px);
+    color: #c9ef62;
+}
+.boogie input,.boogie textarea,.boogie select {
+    background: #0c2118;
+    color: white;
+    border-color: #52745b;
+}
+.craftmas .site-header,.craftmas .site-footer {
+    background: #174330;
+}
+.craftmas .event-banner {
+    background: #9b2931;
+    border-color: #e6c875;
+    color: #000;
+}
+.craftmas .banner {
+    background: #f5e8ce;
+    border-color: #b43138;
+}
+.print-only {
+    display: none;
+}
+@media screen and (max-width:720px) {
+    .columns {
+        flex-direction: column;
+    }
+    .brand {
+        flex-direction: column;
+    }
+    .nav-toggle {
+        display: block;
+        background: #e7d49f;
+        color: #14291e;
+        border: 0;
+        padding: .55rem .8rem;
+        border-radius: 7px;
+        font-weight: 800;
+    }
+    .nav .slicknav_menu {
+        display: block;
+    }
+    .nav ul {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+    }
+    .nav.is-open ul {
+        display: flex;
+    }
+    .nav a {
+        padding: .7rem;
+    }
+    .hero {
+        padding-top: 1.5rem;
+    }
+}
+@media print {
+    body {
+        background: white;
+        color: black;
+        font: 12pt/1.5 Georgia,serif;
+    }
+    header,.site-footer,.nav,.button,.comment-box {
+        display: none!important;
+    }
+    .wrap {
+        width: 100%;
+    }
+    .hero {
+        padding: 0;
+    }
+    .hero img {
+        max-height: 220px;
+        box-shadow: none;
+    }
+    .card,.panel {
+        box-shadow: none;
+        break-inside: avoid;
+    }
+    .print-only {
+        display: block;
+    }
+    a {
+        text-decoration: none;
+        color: black;
+    }
+}

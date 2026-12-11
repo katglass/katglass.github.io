@@ -1,0 +1,227 @@
+<!doctype html>
+<!-- @author Kat Glass, Southern Illinois University Developed: 11-17-2026 Tested: 12-10-2026 -->
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <meta name="description" content="Glass Family Events: Craftmas and Boogie Bash information, memories, and RSVP.">
+        <meta name="author" content="Katherine Glass">
+        <meta name="date-produced" content="2026-12-06">
+        <meta name="date-tested" content="2026-12-10">
+        <title>
+            Gallery | Glass Family Events
+        </title>
+        <link rel="stylesheet" href="css/styles.css">
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js">
+        </script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/SlickNav/1.0.10/jquery.slicknav.min.js">
+        </script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/SlickNav/1.0.10/slicknav.min.css">
+        <script defer src="js/site.js">
+        </script>
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="brand">
+                <a href="index.html">
+                    <h1>
+                        Glass Family Events
+                    </h1>
+                </a>
+                <button class="nav-toggle" aria-expanded="false">
+                    Menu
+                </button>
+            </div>
+            <nav class="nav">
+                <ul class="primary-menu">
+                    <li>
+                        <a href="index.html">
+                            Home
+                        </a>
+                    </li>
+                    <li>
+                        <a href="craftmas.html">
+                            Craftmas
+                        </a>
+                    </li>
+                    <li>
+                        <a href="boogie-bash.html">
+                            Boogie Bash
+                        </a>
+                    </li>
+                    <li>
+                        <a href="upcoming.html">
+                            Upcoming Events
+                        </a>
+                    </li>
+                    <li>
+                        <a class="current" aria-current="page" href="gallery.html">
+                            Gallery
+                        </a>
+                    </li>
+                    <li>
+                        <a href="rsvp.html">
+                            RSVP
+                        </a>
+                    </li>
+                </ul>
+                <div class="mobile-menu">
+                </div>
+            </nav>
+        </header>
+        <main class="wrap">
+            <section id="all">
+                <h2>
+                    Featured Media
+                </h2>
+                <div class="cards featured-media-cards">
+                    <article class="card">
+                        <a
+                            class="featured-media-link"
+                            href="#boogie"
+                            data-gallery-category="boogie"
+                            aria-controls="boogie"
+                        >
+                            <img src="media/boogie-bash/2026/BoogieBashTitle.png">
+                        </a>
+                        <div class="card-body">
+                            <h3>
+                                Boogie Bash
+                            </h3>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <a
+                            class="featured-media-link"
+                            href="#craftmas"
+                            data-gallery-category="craftmas"
+                            aria-controls="craftmas"
+                        >
+                            <img src="media/images/giftsUnderTree.jpg" alt="Gifts under a Christmas tree">
+                        </a>
+                        <div class="card-body">
+                            <h3>
+                                Craftmas
+                            </h3>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <a
+                            class="featured-media-link"
+                            href="#misc"
+                            data-gallery-category="misc"
+                            aria-controls="misc"
+                        >
+                            <img src="media/images/party.png" alt="People dancing at a party">
+                        </a>
+                        <div class="card-body">
+                            <h3>
+                                Miscellaneous
+                            </h3>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <div class="columns">
+                <section class="panel" id="boogie">
+                    <h3>
+                        Boogie Bash Media
+                    </h3>
+                    <ul class="year-gallery-links" aria-label="Boogie Bash Media by year">
+                        <li>
+                            <a href="#boogie-media-gallery" data-gallery-year="2024">2024</a>
+                        </li>
+                        <li>
+                            <a href="#boogie-media-gallery" data-gallery-year="2025">2025</a>
+                        </li>
+                        <li>
+                            <a href="#boogie-media-gallery" data-gallery-year="2026" aria-current="true">2026</a>
+                        </li>
+                    </ul>
+                    <div
+                        class="gallery-placeholder year-gallery-display"
+                        id="boogie-media-gallery"
+                        aria-live="polite"
+                        aria-label="Boogie Bash 2026 image gallery"
+                    >
+                        <p>Select a year to view its Boogie Bash images.</p>
+                    </div>
+                </section>
+                <section class="panel" id="craftmas">
+                    <h3>
+                        Craftmas Media
+                    </h3>
+                    <ul class="year-gallery-links" aria-label="Craftmas Media by year">
+                        <li>
+                            <a href="#craftmas-media-gallery" data-gallery-year="2024">2024</a>
+                        </li>
+                        <li>
+                            <a href="#craftmas-media-gallery" data-gallery-year="2025">2025</a>
+                        </li>
+                        <li>
+                            <a href="#craftmas-media-gallery" data-gallery-year="2026" aria-current="true">2026</a>
+                        </li>
+                    </ul>
+                    <div
+                        class="gallery-placeholder year-gallery-display is-empty"
+                        id="craftmas-media-gallery"
+                        aria-live="polite"
+                        aria-label="Craftmas 2026 image gallery"
+                    >
+                        <p>No Craftmas images are available for 2026 yet.</p>
+                    </div>
+                </section>
+            </div>
+            <section class="panel" id="misc">
+                <h3>
+                    Miscellaneous
+                </h3>
+                <div class="gallery-placeholder">
+                    No miscellaneous images are available yet.
+                </div>
+            </section>
+            <dialog class="lightbox" aria-label="Gallery image viewer">
+                <button class="lightbox-close" type="button" aria-label="Close image viewer">&times;</button>
+                <div class="lightbox-content">
+                    <button
+                        class="lightbox-previous"
+                        type="button"
+                        aria-label="Previous image"
+                        aria-controls="lightbox-image"
+                    >
+                        &larr;
+                    </button>
+                    <img id="lightbox-image" alt="">
+                    <button
+                        class="lightbox-next"
+                        type="button"
+                        aria-label="Next image"
+                        aria-controls="lightbox-image"
+                    >
+                        &rarr;
+                    </button>
+                </div>
+                <p class="lightbox-position" aria-live="polite"></p>
+            </dialog>
+        </main>
+        <footer class="site-footer">
+            <div class="wrap footer-inner">
+                <strong>
+                    Glass Family Events
+                </strong>
+                <span>
+                    <a href="rsvp.html">
+                        RSVP
+                    </a>
+                    ·
+                    <a href="gallery.html">
+                        Gallery
+                    </a>
+                </span>
+                <small>
+                    Last Updated: Dec. 10, 2026
+                </small>
+            </div>
+        </footer>
+    </body>
+</html>
